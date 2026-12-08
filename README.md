@@ -9,7 +9,7 @@
 
 I am a full-stack and mobile software engineer with four years of professional experience building web and mobile apps with **React**, **React Native**, **Node.js**, **TypeScript** and **MongoDB**. I have worked on healthcare, live streaming, ERP and e-commerce products.
 
-In October 2025 I moved from Karachi to Italy for an **M.Sc. in Data Science at the University of Parma** (expected June 2027). Lately I have been building with LLMs using **LangChain.js** and **Zod**.
+In October 2025 I moved from Karachi to Italy for an **M.Sc. in Data Science at the University of Parma** (expected June 2027), and kept working for Sybrid part-time and remotely alongside my studies. Lately I have been building with LLMs using **LangChain.js** and **Zod**.
 
 🟢 **Open to software engineering internships from January 2027**, anywhere in Italy or fully remote: React developer, React Native developer, frontend, full-stack (MERN) or Node.js roles.
 
@@ -39,6 +39,9 @@ In October 2025 I moved from Karachi to Italy for an **M.Sc. in Data Science at 
 
 ### 💼 Experience
 
+- **Software Engineer, Part-time Contract**, Sybrid Private Limited (Lakson Group), remote from Parma · *Oct 2025 – Dec 2026*
+  - Kept building Little Angel Medical, a healthcare app that helps parents track a child's growth against WHO standards, about 20 hours a week alongside a full-time M.Sc.
+  - Shipped new features across the React Native app, the React admin dashboard and the Node.js API, fixed production bugs and reviewed other developers' code.
 - **Software Engineer**, Sybrid Private Limited (Lakson Group), Karachi · *Jun 2022 – Oct 2025*
   - Built web and mobile products for healthcare, live streaming, ERP and e-commerce clients with React, React Native, Node.js and MongoDB.
   - Learned SignalR from scratch and shipped a live group chat to production in three days for the NBB (National Broadband) app.
